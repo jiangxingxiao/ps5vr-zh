@@ -1,0 +1,15 @@
+diff --git a/app/src/ui_text.c b/app/src/ui_text.c
+index 4734838..752cfe1 100644
+--- a/app/src/ui_text.c
++++ b/app/src/ui_text.c
+@@ -126,9 +126,9 @@ static int chain(ui_weight w, int *out)
+     out[n++] = F_INTER_R + (int)w;
+     out[n++] = bold ? F_NASKH_B : F_NASKH_R;
+     out[n++] = F_EMOJI;
++    out[n++] = F_SYS_CN;
+     out[n++] = bold ? F_SYS_JP_B : F_SYS_JP_R;
+     out[n++] = bold ? F_SYS_KR_B : F_SYS_KR_R;
+-    out[n++] = F_SYS_CN;
+     out[n++] = bold ? F_SYS_TH_B : F_SYS_TH_R;
+     return n;
+ }

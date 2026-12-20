@@ -1,0 +1,14 @@
+diff --git a/app/sce_sys/param.json b/app/sce_sys/param.json
+index 572966a..4001723 100644
+--- a/app/sce_sys/param.json
++++ b/app/sce_sys/param.json
+@@ -23,6 +23,9 @@
+     "defaultLanguage": "en-US",
+     "en-US": {
+       "titleName": "PS5VR"
++    },
++    "zh-Hans": {
++      "titleName": "PS5VR"
+     }
+   },
+   "masterVersion": "01.00",
